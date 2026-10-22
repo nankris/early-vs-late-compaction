@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""#012: one long resumed session (14 turns, one package per turn) at two auto-compaction limits.
+"""One long resumed session (14 turns, one package per turn) at two auto-compaction limits.
 Per-chain totals -> results/summary.csv, per-turn -> results/per_turn.csv, chart -> results/chart.png.
 Also counts compactions straight from the session rollouts (top-level "compacted" records)."""
 import glob, json, os

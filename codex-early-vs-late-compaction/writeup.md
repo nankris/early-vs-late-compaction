@@ -1,6 +1,6 @@
 # Compacting early made a long Codex session 22% cheaper, and nothing broke
 
-*Draft. Tech in General experiment #012. Numbers are from 84 headless Codex turns (6 sessions of 14 turns) on 2026-10-14. All $ figures are estimates at API list price.*
+*Numbers are from 84 headless Codex turns (6 sessions of 14 turns) on 2026-10-14. All $ figures are estimates at API list price.*
 
 Coding agents keep the whole conversation in context, so a long session re-reads more and more on every turn. Codex can summarize ("compact") the history once the context passes a limit, set by `model_auto_compact_token_limit`. The usual worry: compact too early and the agent forgets things it needs. I wanted to know what early compaction actually buys you, and what it costs.
 
@@ -11,7 +11,7 @@ One Codex session (CLI 0.162.1, gpt-6.1-sol, ChatGPT Plus login) fixed 14 small 
 - **early**: compact once the context passes 25K tokens
 - **default**: no limit set (Codex's own limit is far above anything this session reached)
 
-Three full sessions each. A fourth pair died halfway when my sandbox restarted, so I left it out.
+Three full sessions each. A fourth pair died halfway when my VM restarted, so I left it out.
 
 ## What happened
 

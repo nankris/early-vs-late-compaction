@@ -1,4 +1,4 @@
-# #012 Early vs late compaction in one long Codex session
+# Early vs late compaction in one long Codex session
 
 **Question.** In one long Codex session, does compacting early (a low `model_auto_compact_token_limit`) save money compared with letting the context grow, and does it cost any task success?
 
@@ -12,20 +12,19 @@
 - Arms (run in parallel pairs, so both arms of a rep saw the same time window):
   - `early25k`: `-c model_auto_compact_token_limit=25000`
   - `default`: key unset (the model's built-in limit; never reached here)
-- Reps: 1, 3, 4. **Rep 2 was lost**: the sandbox VM restarted mid-run (14:45 UTC) and killed both rep-2 sessions after 6–7 turns. Those rows are kept in `results/interrupted_rep2.csv` and `results/raw_interrupted_rep2/` but excluded. A first attempt that failed to resume (a harness bug) is in `results/discarded_bad_resume/`, also excluded.
+- Reps: 1, 3, 4. **Rep 2 was lost**: the VM I ran on restarted mid-run (14:45 UTC) and killed both rep-2 sessions after 6–7 turns. Those rows are kept in `results/interrupted_rep2.csv` and `results/raw_interrupted_rep2/` but excluded. A first attempt that failed to resume (a harness bug) is in `results/discarded_bad_resume/`, also excluded.
 - Cost estimate: gpt-6.1-sol API list price $2.00/M uncached input, $0.10/M cached input, $10.00/M output (https://developers.openai.com/api/docs/models/gpt-6.1-sol, checked 2026-10-14). **All $ figures are estimates**; Plus is a flat subscription.
 
 ## Exact commands
 
 ```bash
-source /workspace/tools/setup.sh
 # one session = 14 turns: chain.sh EXP COND REP [config...]
 scripts/harness/chain.sh . early25k 1 model_auto_compact_token_limit=25000
 scripts/harness/chain.sh . default 1
 # both arms for reps (as run)
 REPS="1 2" scripts/run_chains.sh ; REPS=3 scripts/run_chains.sh ; REPS=4 scripts/run_chains.sh
 # analysis (needs pandas + matplotlib)
-/workspace/tools/mlenv/bin/python scripts/analyze.py
+python scripts/analyze.py
 ```
 
 ## Results (84 turns in 6 complete sessions, 2026-10-14 14:19–15:21 UTC / 19:49–20:51 IST)
@@ -64,7 +63,7 @@ Chart: `results/chart.png` (context size per turn with compaction marks, cumulat
 - Default reasoning effort; reasoning tokens were reported as 0.
 
 ## Files
-- `scripts/harness/`: copy of the shared harness (`run_one.py`, `chain.sh`, `driver.sh`, `backfill.py`, fixtures)
+- `scripts/harness/`: the harness (`run_one.py`, `chain.sh`, `driver.sh`, `backfill.py`, fixtures)
 - `scripts/run_chains.sh`, `scripts/analyze.py`
 - `results/runs.csv` (one row per turn), `results/per_turn.csv`, `results/summary.csv` (per session), `results/summary_by_arm.csv`, `results/chain.log`
 - `results/raw/*.jsonl`: raw `codex exec --json` streams per turn
