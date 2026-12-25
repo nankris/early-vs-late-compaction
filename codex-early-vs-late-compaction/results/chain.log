@@ -31,13 +31,13 @@ errors: ['{"type": "error", "message": "Reconnecting... 2/5 (exceeded retry limi
 errors: ['{"type": "error", "message": "Reconnecting... 2/5 (exceeded retry limit, last status: 429 Too Many Requests)"}']
 {"cond": "default", "task": "T10_replace_all", "rep": 1, "passed": 1, "subtests_passed": 13, "total_tokens": 175717, "cached_input_tokens": 173824, "est_cost_usd": 0.02397, "model_calls": 3, "compactions": 0, "wall_s": 127.6, "limit_error": "", "retries": 1, "rl_primary_used_pct": 42.0}
 {"cond": "early25k", "task": "T11_shortctx", "rep": 1, "passed": 1, "subtests_passed": 14, "total_tokens": 70769, "cached_input_tokens": 69504, "est_cost_usd": 0.01135, "model_calls": 3, "compactions": 0, "wall_s": 61.5, "limit_error": "", "retries": 0, "rl_primary_used_pct": 42.0}
-/workspace/work/tig/_harness/chain.sh: line 34: !=: command not found
-/workspace/work/tig/_harness/chain.sh: line 35: syntax error near unexpected token `fi'
-/workspace/work/tig/_harness/chain.sh: line 35: `  fi'
+_harness/chain.sh: line 34: !=: command not found
+_harness/chain.sh: line 35: syntax error near unexpected token `fi'
+_harness/chain.sh: line 35: `  fi'
 {"cond": "default", "task": "T11_shortctx", "rep": 1, "passed": 1, "subtests_passed": 14, "total_tokens": 178780, "cached_input_tokens": 176896, "est_cost_usd": 0.0238, "model_calls": 3, "compactions": 0, "wall_s": 57.4, "limit_error": "", "retries": 0, "rl_primary_used_pct": 42.0}
-/workspace/work/tig/_harness/chain.sh: line 34: !=: command not found
-/workspace/work/tig/_harness/chain.sh: line 35: syntax error near unexpected token `fi'
-/workspace/work/tig/_harness/chain.sh: line 35: `  fi'
+_harness/chain.sh: line 34: !=: command not found
+_harness/chain.sh: line 35: syntax error near unexpected token `fi'
+_harness/chain.sh: line 35: `  fi'
 {"cond": "early25k", "task": "N01_median", "rep": 2, "passed": 1, "subtests_passed": 2, "total_tokens": 71910, "cached_input_tokens": 61952, "est_cost_usd": 0.02869, "model_calls": 4, "compactions": 0, "wall_s": 52.9, "limit_error": "", "retries": 0, "rl_primary_used_pct": 43.0}
 chain early25k r2 thread=01a13ad5-240b-7282-81fc-b3126eed236c
 {"cond": "default", "task": "N01_median", "rep": 2, "passed": 1, "subtests_passed": 2, "total_tokens": 70958, "cached_input_tokens": 59264, "est_cost_usd": 0.03219, "model_calls": 4, "compactions": 0, "wall_s": 59.0, "limit_error": "", "retries": 0, "rl_primary_used_pct": 43.0}
@@ -87,7 +87,7 @@ errors: ['{"type": "error", "message": "Reconnecting... 2/5 (exceeded retry limi
 {"cond": "default", "task": "T10_replace_all", "rep": 3, "passed": 1, "subtests_passed": 13, "total_tokens": 131582, "cached_input_tokens": 122496, "est_cost_usd": 0.03317, "model_calls": 3, "compactions": 0, "wall_s": 20.1, "limit_error": "", "retries": 0, "rl_primary_used_pct": 60.0}
 {"cond": "early25k", "task": "T04_tabs", "rep": 3, "passed": 1, "subtests_passed": 8, "total_tokens": 62889, "cached_input_tokens": 56448, "est_cost_usd": 0.02037, "model_calls": 3, "compactions": 0, "wall_s": 51.0, "limit_error": "", "retries": 0, "rl_primary_used_pct": 60.0}
 {"cond": "default", "task": "T11_shortctx", "rep": 3, "passed": 1, "subtests_passed": 14, "total_tokens": 134627, "cached_input_tokens": 132864, "est_cost_usd": 0.01909, "model_calls": 3, "compactions": 0, "wall_s": 40.9, "limit_error": "", "retries": 0, "rl_primary_used_pct": 60.0}
-CHAIN_DONE exp=/workspace/work/tig/012-codex-early-vs-late-compaction cond=default rep=3 thread=01a13ae7-eac9-72d0-9da5-fd471b2f0b2c all_pass_rc=0 SUMMARY 14/14 passing
+CHAIN_DONE exp=codex-early-vs-late-compaction cond=default rep=3 thread=01a13ae7-eac9-72d0-9da5-fd471b2f0b2c all_pass_rc=0 SUMMARY 14/14 passing
 {"cond": "early25k", "task": "T05_stale", "rep": 3, "passed": 1, "subtests_passed": 8, "total_tokens": 64530, "cached_input_tokens": 63104, "est_cost_usd": 0.01108, "model_calls": 3, "compactions": 0, "wall_s": 18.4, "limit_error": "", "retries": 0, "rl_primary_used_pct": 60.0}
 {"cond": "early25k", "task": "T06_neardup", "rep": 3, "passed": 1, "subtests_passed": 9, "total_tokens": 67731, "cached_input_tokens": 64640, "est_cost_usd": 0.01473, "model_calls": 3, "compactions": 0, "wall_s": 42.9, "limit_error": "", "retries": 0, "rl_primary_used_pct": 61.0}
 {"cond": "early25k", "task": "T07_multihunk", "rep": 3, "passed": 1, "subtests_passed": 10, "total_tokens": 64341, "cached_input_tokens": 53248, "est_cost_usd": 0.02977, "model_calls": 4, "compactions": 1, "wall_s": 85.1, "limit_error": "", "retries": 0, "rl_primary_used_pct": 63.0}
@@ -95,7 +95,7 @@ CHAIN_DONE exp=/workspace/work/tig/012-codex-early-vs-late-compaction cond=defau
 {"cond": "early25k", "task": "T09_delete", "rep": 3, "passed": 1, "subtests_passed": 12, "total_tokens": 71736, "cached_input_tokens": 66816, "est_cost_usd": 0.01829, "model_calls": 3, "compactions": 0, "wall_s": 15.8, "limit_error": "", "retries": 0, "rl_primary_used_pct": 63.0}
 {"cond": "early25k", "task": "T10_replace_all", "rep": 3, "passed": 1, "subtests_passed": 13, "total_tokens": 65384, "cached_input_tokens": 55552, "est_cost_usd": 0.02756, "model_calls": 4, "compactions": 1, "wall_s": 69.6, "limit_error": "", "retries": 0, "rl_primary_used_pct": 64.0}
 {"cond": "early25k", "task": "T11_shortctx", "rep": 3, "passed": 1, "subtests_passed": 14, "total_tokens": 48162, "cached_input_tokens": 43648, "est_cost_usd": 0.01537, "model_calls": 3, "compactions": 0, "wall_s": 15.0, "limit_error": "", "retries": 0, "rl_primary_used_pct": 64.0}
-CHAIN_DONE exp=/workspace/work/tig/012-codex-early-vs-late-compaction cond=early25k rep=3 thread=01a13ae7-eaeb-7681-ae92-861f8de506c3 all_pass_rc=0 SUMMARY 14/14 passing
+CHAIN_DONE exp=codex-early-vs-late-compaction cond=early25k rep=3 thread=01a13ae7-eaeb-7681-ae92-861f8de506c3 all_pass_rc=0 SUMMARY 14/14 passing
 ALL_DONE 1791990429
 {"cond": "default", "task": "N01_median", "rep": 4, "passed": 1, "subtests_passed": 2, "total_tokens": 65434, "cached_input_tokens": 56448, "est_cost_usd": 0.02609, "model_calls": 4, "compactions": 0, "wall_s": 22.5, "limit_error": "", "retries": 0, "rl_primary_used_pct": 64.0}
 chain default r4 thread=01a13af4-0f5e-7f12-a6ff-977c4201b725
@@ -131,7 +131,7 @@ errors: ['{"type": "error", "message": "Reconnecting... 2/5 (exceeded retry limi
 {"cond": "early25k", "task": "T09_delete", "rep": 4, "passed": 1, "subtests_passed": 12, "total_tokens": 49501, "cached_input_tokens": 47232, "est_cost_usd": 0.01097, "model_calls": 3, "compactions": 0, "wall_s": 13.6, "limit_error": "", "retries": 0, "rl_primary_used_pct": 75.0}
 {"cond": "early25k", "task": "T10_replace_all", "rep": 4, "passed": 1, "subtests_passed": 13, "total_tokens": 51223, "cached_input_tokens": 49152, "est_cost_usd": 0.01132, "model_calls": 3, "compactions": 0, "wall_s": 46.0, "limit_error": "", "retries": 0, "rl_primary_used_pct": 75.0}
 {"cond": "default", "task": "T11_shortctx", "rep": 4, "passed": 1, "subtests_passed": 14, "total_tokens": 121443, "cached_input_tokens": 91776, "est_cost_usd": 0.07061, "model_calls": 3, "compactions": 0, "wall_s": 64.1, "limit_error": "", "retries": 0, "rl_primary_used_pct": 75.0}
-CHAIN_DONE exp=/workspace/work/tig/012-codex-early-vs-late-compaction cond=default rep=4 thread=01a13af4-0f5e-7f12-a6ff-977c4201b725 all_pass_rc=0 SUMMARY 14/14 passing
+CHAIN_DONE exp=codex-early-vs-late-compaction cond=default rep=4 thread=01a13af4-0f5e-7f12-a6ff-977c4201b725 all_pass_rc=0 SUMMARY 14/14 passing
 {"cond": "early25k", "task": "T11_shortctx", "rep": 4, "passed": 1, "subtests_passed": 14, "total_tokens": 52925, "cached_input_tokens": 51584, "est_cost_usd": 0.00974, "model_calls": 3, "compactions": 0, "wall_s": 20.0, "limit_error": "", "retries": 0, "rl_primary_used_pct": 76.0}
-CHAIN_DONE exp=/workspace/work/tig/012-codex-early-vs-late-compaction cond=early25k rep=4 thread=01a13af4-0f38-7160-bd9e-e26268f7b902 all_pass_rc=0 SUMMARY 14/14 passing
+CHAIN_DONE exp=codex-early-vs-late-compaction cond=early25k rep=4 thread=01a13af4-0f38-7160-bd9e-e26268f7b902 all_pass_rc=0 SUMMARY 14/14 passing
 ALL_DONE 1791991262
